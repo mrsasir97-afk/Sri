@@ -122,7 +122,7 @@ export default function HeroSection({ onBookClick }) {
               </div>
               <div className="text-center lg:text-left">
                 <CountUp target={15000} suffix="+" duration={3000} formatNumber={true} />
-                <div className="text-xs text-slate-400 font-medium">Patients Treated</div>
+                <div className="text-xs text-slate-400 font-medium">Patients Served</div>
               </div>
               <div className="text-center lg:text-left">
                 <CountUp target={100} suffix="%" duration={3000} />
