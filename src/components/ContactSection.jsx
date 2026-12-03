@@ -34,13 +34,13 @@ const HOSPITAL = {
   name: 'Sri Dhanvanthri Ayurveda Hospital',
 
   address: {
-    line1: '27, Sankaramadam Street',
+    line1: 'No.17, West Hanumar Kovil Street',
     line2: 'Fathima Layout, Viluppuram',
     line3: 'Tamil Nadu – 605602, India',
   },
 
   shortAddress:
-    '27, Sankaramadam Street, Fathima Layout, Viluppuram, Tamil Nadu 605602',
+    'No.17, West Hanumar Kovil Street, Fathima Layout, Viluppuram, Tamil Nadu 605602',
 
   landmark: 'West Hanumar Kovil Street / Villupuram Head Post Office area',
 
@@ -64,8 +64,8 @@ const GOOGLE_MAPS_API_KEY =
 
 const googleMapsEmbedUrl = GOOGLE_MAPS_API_KEY
   ? `https://www.google.com/maps/embed/v1/place?key=${encodeURIComponent(
-      GOOGLE_MAPS_API_KEY
-    )}&q=${encodeURIComponent(HOSPITAL.mapsDestination)}&zoom=17&maptype=roadmap`
+    GOOGLE_MAPS_API_KEY
+  )}&q=${encodeURIComponent(HOSPITAL.mapsDestination)}&zoom=17&maptype=roadmap`
   : '';
 
 
@@ -712,7 +712,7 @@ export default function ContactSection() {
                     </h4>
 
                     <p className="text-xs text-ayurveda-goldLight font-medium">
-                      27, Sankaramadam Street, Viluppuram
+                      No.17, West Hanumar Kovil Street, Viluppuram
                     </p>
 
                   </div>

@@ -59,7 +59,7 @@ export default function HeroSection({ onBookClick }) {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
+
           {/* Hero Left Content */}
           <motion.div
             initial={{ opacity: 0, x: -40 }}
@@ -118,11 +118,11 @@ export default function HeroSection({ onBookClick }) {
             <div className="pt-6 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-xl mx-auto lg:mx-0">
               <div className="text-center lg:text-left">
                 <CountUp target={13} suffix="+" duration={3000} />
-                <div className="text-xs text-slate-400 font-medium">Years Trust</div>
+                <div className="text-xs text-slate-400 font-medium">Years of Trust</div>
               </div>
               <div className="text-center lg:text-left">
                 <CountUp target={15000} suffix="+" duration={3000} formatNumber={true} />
-                <div className="text-xs text-slate-400 font-medium">Patients Cured</div>
+                <div className="text-xs text-slate-400 font-medium">Patients Treated</div>
               </div>
               <div className="text-center lg:text-left">
                 <CountUp target={100} suffix="%" duration={3000} />
@@ -149,7 +149,7 @@ export default function HeroSection({ onBookClick }) {
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ayurveda-dark via-transparent to-transparent opacity-80" />
-                
+
                 {/* Floating Glassmorphism Badge with 8K Logo Seal */}
                 <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 p-3 sm:p-4 rounded-2xl glass-card border border-ayurveda-gold/40 backdrop-blur-md shadow-2xl z-20 flex items-center space-x-3">
                   <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-tr from-ayurveda-forest via-ayurveda-gold to-ayurveda-goldLight p-[2px] shadow-xl shrink-0">
