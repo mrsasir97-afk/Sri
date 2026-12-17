@@ -35,14 +35,14 @@ const HOSPITAL = {
 
   address: {
     line1: 'No.17, West Hanumar Kovil Street',
-    line2: 'Fathima Layout, Viluppuram',
+    line2: ' Viluppuram',
     line3: 'Tamil Nadu – 605602, India',
   },
 
   shortAddress:
-    'No.17, West Hanumar Kovil Street, Fathima Layout, Viluppuram, Tamil Nadu 605602',
+    'No.17, West Hanumar Kovil Street,  Viluppuram, Tamil Nadu 605602',
 
-  landmark: 'West Hanumar Kovil Street / Villupuram Head Post Office area',
+  landmark: 'West Hanumar Kovil Street /Located Behind Street Head Post Office',
 
   phone1: '8778307484',
   phone2: '9994724910',
